@@ -1,0 +1,9 @@
+[submodule "monitor-backend"]
+	path = monitor-backend
+	url = git@github.com:Youchunmaru/monitor-backend.git
+[submodule "monitor-frontend"]
+	path = monitor-frontend
+	url = git@github.com:Youchunmaru/monitor-frontend.git
+[submodule "monitor-telemetry"]
+	path = monitor-telemetry
+	url = git@github.com:Youchunmaru/monitor-telemetry.git
